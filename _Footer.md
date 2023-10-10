@@ -1,0 +1,1 @@
+Delta Incorperation, GDPS Copyright strikes may apply.
